@@ -1,0 +1,27 @@
+# Logs
+*.log*
+
+# Environment files
+*.env*
+!*.env.example
+
+# OS files
+*.DS_Store*
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+target/
+
+# Maven wrapper
+backend/.mvn/wrapper/apache-maven-*/
+backend/.mvn/wrapper/apache-maven-*.zip
+
+# IDE
+.idea/
+.vscode/
+
+# Uploaded files
+uploads/

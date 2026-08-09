@@ -1,0 +1,17 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: careerpilot-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: careerpilot
+      MYSQL_USER: careerpilot
+      MYSQL_PASSWORD: careerpilot
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3306:3306"
+    volumes:
+      - careerpilot_mysql:/var/lib/mysql
+
+volumes:
+  careerpilot_mysql:
